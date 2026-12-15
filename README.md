@@ -1,5 +1,8 @@
 # Playnite Web
 
+> [!WARNING]
+> **Playnite Web is no longer actively maintained.** It will not receive new features or regular updates. The code remains available under its license.
+
 Share, automate, and remotely control your entire game library online with self-hosted Playnite Web. Learn more from the [documentation](./docs/user-guides/setup-guide.md).
 
 <div style="display: flex">
